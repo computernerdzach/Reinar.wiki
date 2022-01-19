@@ -12,3 +12,7 @@ Feel free to add specific years and order events in ways that are logical or int
 * A large icy mountain and surrounding mountain range develop along the frozen south-west.
 * The mysterious fog island seems to have a giant, phallic like obelisk rising up into the sky.
 * Near the eastern coast, an iridescent lake of acid appears.
+### Years 1001 - 1500:
+* A dry arid desert develops near the central eastern mountains.
+* The large jungle island is made up of pink jungles and pink waterfalls
+* The south-eastern peninsula is a dead zone, hosting no life.
