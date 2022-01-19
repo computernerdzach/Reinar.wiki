@@ -1,1 +1,1 @@
-A comprehensive timeline of the history of Reinar.
+A comprehensive timeline of the history of [Reinar](https://github.com/computernerdzach/Reinar/wiki/Reinar).
