@@ -1,4 +1,5 @@
-A comprehensive timeline of the history of [Reinar](https://github.com/computernerdzach/Reinar/wiki/Reinar). Feel free to add specific years and order events in ways that are logical or interesting to the narrative.
+A comprehensive timeline of the history of [Reinar](https://github.com/computernerdzach/Reinar/wiki/Reinar).
+* Feel free to add specific years and order events in ways that are logical or interesting to the narrative.
 
 ### Years 0 - 500:
 * The large island in the north-west develops a dramatic set of waterfalls surrounded by lush jungle.
