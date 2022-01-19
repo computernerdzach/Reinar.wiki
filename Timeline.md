@@ -16,3 +16,5 @@ Feel free to expand on the points, add specific years, and order events in ways 
 * A dry arid desert develops near the central eastern mountains.
 * The large jungle island is made up of pink jungles and pink waterfalls
 * The south-eastern peninsula is a dead zone, hosting no life.
+### Years 1501 - 2000:
+* 
