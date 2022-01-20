@@ -71,3 +71,10 @@ Feel free to expand on the points, add specific years, and order events in ways 
 * A race of mogogol take residence in the area north-east, in the lakes west of the river deltas.
 * The mogogol build underwater cities where the lakes expand underground.
 * A volcano appears in the north, near the icy mountains.
+### Years 4301 - 4400:
+* The centaur race sees an offshoot in a sub-race of zebrataurs.
+* Near the arid south-western peninsula, a colony of tortles appears.
+* On the north-western peninsula, nearest to Draconis, is a colony of kangas.
+* The dragonborn, a subrace of dragons, create a subrace of their own in kobolds.
+* The centaurs create an order dedicated to healing, gaining expert knowledge of the use of herbs and other  plants for medicinal uses.
+* A race of darkones appears near the giant hole with the upward flowing water, though it is believed they occupy many areas on the map due to an underground network of caverns and tunnels.
