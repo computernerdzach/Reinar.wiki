@@ -62,3 +62,12 @@ Feel free to expand on the points, add specific years, and order events in ways 
 * The dwarves build a dwarven city in the south-western section of the mountains.
 * Advancing their city, the dwarves gain expert knowledge in architecture.
 * A race of ice giants appears in the southern frozen mountains.
+### Years 4201 - 4300
+* Due to the acidic vapors wafting over the mountains where the rock elementals reside, a subrace of acid elementals springs forth.
+* The island in the middle of the lake in the south births a race of ents.
+* The dwarven city, noting the acidic vapors, is advanced to now have expert knowledge in poisons and toxins.
+* The city of Draconis advances, and volcanic deposits from across the sea assemble into floating islands above it. As a result of preparing these islands to host life, the city gains an expert knowledge of terraforming.
+* A race of pixies populate the central area of the strange bog in the south-east.
+* A race of mogogol take residence in the area north-east, in the lakes west of the river deltas.
+* The mogogol build underwater cities where the lakes expand underground.
+* A volcano appears in the north, near the icy mountains.
