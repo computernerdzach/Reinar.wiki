@@ -18,4 +18,6 @@ Feel free to expand on the points, add specific years, and order events in ways 
 * The south-eastern peninsula is a dead zone, hosting no life.
 ### Years 1501 - 2000:
 * Highlands with sheer cliffs develop north of the mountains
-* 
+* The smaller islands surrounding the pink island take on hues of their own; cyan, yellow, and black, respectively.
+* The dead peninsula in the south east is becoming surrounded by lush, fertile land.
+* A large crack, like a ravine, appears in the ground near the cave in the central mountains.
