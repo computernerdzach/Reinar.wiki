@@ -2,6 +2,7 @@ A comprehensive timeline of the history of [Reinar](https://github.com/computern
 
 Feel free to expand on the points, add specific years, and order events in ways that are logical or interesting to the narrative.
 
+## **FIRST AGE**
 ### Years 0 - 500:
 * The large island in the north-west develops a dramatic set of waterfalls surrounded by lush jungle.
 * Far to the south-west, harsh, snowy climes develop.
