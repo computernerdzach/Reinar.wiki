@@ -18,7 +18,13 @@ Feel free to expand on the points, add specific years, and order events in ways 
 * The large jungle island is made up of pink jungles and pink waterfalls
 * The south-eastern peninsula is a dead zone, hosting no life.
 ### Years 1501 - 2000:
-* Highlands with sheer cliffs develop north of the mountains
+* Sheer cliffs develop north of the mountains
 * The smaller islands surrounding the pink island take on hues of their own; cyan, yellow, and black, respectively.
 * The dead peninsula in the south east is becoming surrounded by lush, fertile land.
 * A large crack, like a ravine, appears in the ground near the cave in the central mountains.
+### Years 2001 - 2500:
+* The sheer cliffs develop a flat plain that host high winds.
+* Dragons appear on the pink island as the first intelligent race as a +1 alignment, and quickly become +2 alignment.
+* On the cyan island near the pink island, flightless dragons are spawned as a sub-race of the dragons.
+* Acid vapors from the iridescent lake drift over to the mountains just to the west.
+* Directly south of the island with the phallic obelisk, an island becomes densely populated with a gigantic mushroom forest.
