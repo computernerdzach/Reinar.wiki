@@ -36,3 +36,11 @@ Feel free to expand on the points, add specific years, and order events in ways 
 * A giant hole appears in the ground in the lower mid-west.
 * A large forest, bordered by a lake on it's northern side, rests along the west coast, just south-east of Draconis.
 * An ice shelf develops along the northern most coastline, with icy mountains trailing down the land to the south and west.
+* The giant hole has water begin to flow up and out of it, seemingly against gravity, creating a large lake around what is now an island.
+* The lake being filled with water from the hole erodes a river moving south, spilling out into the sea.
+* The forest on the west coast expands.
+### Years 3501 - 4000: 
+* The frozen mountains in the south expand, effectively cutting off access to the south-western tip.
+* In the east, a bog appears along the western edge of the southern coast.
+* Draconis, seeking to leave the world a better place than they found it, increases the city alignment to +3.
+## **SECOND AGE**
