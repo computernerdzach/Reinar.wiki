@@ -1,8 +1,9 @@
-# Welcome to the Reinar wiki!
-## Reinar, sometime around the year 5100:
-![](https://user-images.githubusercontent.com/45415247/150239540-41158060-d75b-4285-9e0d-4b1add1216a8.png)
+## Welcome to the Reinar wiki!
 Reinar is a continent surrounded by the sea, with a small collection of islands to the north-west. 
 This wiki aims to record the timeline leading up to now, and will include articles on relevant topics, such as races, cities, events, historical figures, etc.
+
+## Reinar, sometime around the year 5100:
+![](https://user-images.githubusercontent.com/45415247/150239540-41158060-d75b-4285-9e0d-4b1add1216a8.png)
 
 ## Some facts about Reinar:
 1. Dragons, not to be mistaken for dragon-folk, are the dominant species of Reinar, developing technology and technique long before any other creature.
