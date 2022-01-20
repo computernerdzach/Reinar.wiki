@@ -1,4 +1,5 @@
-![](https://user-images.githubusercontent.com/45415247/150239511-b1b32d66-08ce-49d1-835f-e8d07a9e9f69.png)# Welcome to the Reinar wiki!
+![](https://user-images.githubusercontent.com/45415247/150239511-b1b32d66-08ce-49d1-835f-e8d07a9e9f69.png)
+# Welcome to the Reinar wiki!
 Reinar is a continent surrounded by the sea, with a small collection of islands to the north-west. 
 This wiki aims to record the timeline leading up to now, and will include articles on relevant topics, such as races, cities, events, historical figures, etc.
 
