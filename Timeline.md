@@ -44,3 +44,10 @@ Feel free to expand on the points, add specific years, and order events in ways 
 * In the east, a bog appears along the western edge of the southern coast.
 * Draconis, seeking to leave the world a better place than they found it, increases the city alignment to +3.
 ## **SECOND AGE**
+### Years 4001 - 4100:
+* A race of highlings (very much like halflings) settles on the high windy plains, and begin harnessing the the powerful breeze for sport, allowing them to glide with large ride-able kites.
+* A race of rock elementals springs forth in the central-eastern mountains, their city advances and they pioneer alchemy.
+* A race of centaurs settles south of the west-coast forest.
+* The dragons of Draconis create a subrace of dragonborn. 
+* Draconis gains expert knowledge in engineering.
+* Draconis' civilization advances, harnessing and pioneering wild magic.
