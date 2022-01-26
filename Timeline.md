@@ -78,3 +78,7 @@ Feel free to expand on the points, add specific years, and order events in ways 
 * The dragonborn, a subrace of dragons, create a subrace of their own in kobolds.
 * The centaurs create an order dedicated to healing, gaining expert knowledge of the use of herbs and other  plants for medicinal uses.
 * A race of darkones appears near the giant hole with the upward flowing water, though it is believed they occupy many areas on the map due to an underground network of caverns and tunnels.
+### Years 4401 - 4500:
+* Catastrophe strikes Draconis as one of the floating islands crashes down on the city below.
+* An avatar is created (ANDREW FILL THIS IN), commanding the city of Draconis to expand and build rails over sea to the kangas, connecting the societies. This opens trade routes, and Kangas and Dragonborn begin to freely mingle into each other's societies.
+* Avatar, first rock elemental to come out of the mountains, serves as avatar to both Dwarves and Rock Elementals, who is the Ambassador of the mountain range. Avatar creates order of coal transportation / rail engineers.
