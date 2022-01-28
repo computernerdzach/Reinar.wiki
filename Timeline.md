@@ -82,3 +82,8 @@ Feel free to expand on the points, add specific years, and order events in ways 
 * Catastrophe strikes Draconis as one of the floating islands crashes down on the city below.
 * An avatar is created (ANDREW FILL THIS IN), commanding the city of Draconis to expand and build rails over sea to the kangas, connecting the societies. This opens trade routes, and Kangas and Dragonborn begin to freely mingle into each other's societies.
 * Avatar, first rock elemental to come out of the mountains, serves as avatar to both Dwarves and Rock Elementals, who is the Ambassador of the mountain range. Avatar creates order of coal transportation / rail engineers.
+### Years 4501 - 4600:
+* The dragons build a railway over the sea, connecting their island with the kanga community. Upon making contact, the dragons help the kangas build their community into a city.
+* The huge southern lake surrounding the island of ents begins to host a growing population of reverse mermaids.
+* A subrace of the highlings branches off, they are much taller and they're called humans. They establish their presence west of the highlands, building a village with a wall on the west side.
+* The highling community in the highlands sees the beginning of a powerful multi-generational dynasty dedicated to tinkering, known as the HairyKnuckle Dynasty.
