@@ -87,3 +87,38 @@ Feel free to expand on the points, add specific years, and order events in ways 
 * The huge southern lake surrounding the island of ents begins to host a growing population of reverse mermaids.
 * A subrace of the highlings branches off, they are much taller and they're called humans. They establish their presence west of the highlands, building a village with a wall on the west side.
 * The highling community in the highlands sees the beginning of a powerful multi-generational dynasty dedicated to tinkering, known as the HairyKnuckle Dynasty.
+### Years 4601 - 4700
+* Highlings build powered rails to move things up and down from the highlands, much in the vein of german mountain coasters.
+* An earthquake breaks off the peninsula in the south east where the tortles congregate.
+* Dragonborn help humans build a city, and humans advance their knowledge in warfare.
+* A small splinter group of reverse-mermaids, or the merjerks, form with the intent of world domination.
+* The dwarves discover gem deposits in the caves below their city.
+### Years 4701 - 4800:
+* The dark ones race gains a point of good alignment.
+* The humans raise an army.
+* Merjerks attack the ents unsuccessfully, they are scattered but begin to regroup.
+* A railway is built, connecting the dwarves to the highlings.
+* Dwarves set up a shipping yard based on the new crystal trade.
+### Years 4801 - 4900:
+* Humans unsuccessfully attack the kanga city, resulting in the destruction of the human army.
+* The dragons create a new race of warforged, intended to act as defense for the kanga and dragon cities.
+* Dragons make a retaliatory attack on the human city, wiping out their defensive wall. The city, Murica, is the first official extension of the dragon empire.
+* Dark ones have been recording cultural, political, and other histories as the observe the many societies. As the underground networks connect most of the continent, this is all added to a collective cache of information of the whole world. 
+* From the rock golems, a subrace of sandshifters emerges, serving as the golem's first line of defense.
+* The dwarves raise an army.
+### Years 4901 - 5000:
+* A unique centaur, taking the form of a hose with a human face, becomes an avatar of his people. His name is Hey-seuss, and he inspires a movement towards art and culture.
+* The centaurs build a city.
+* The human city of Murica is further corrupted to a -2 alignment. In these trying times, an avatar in the form of a diplomat comes to popularity.
+* Kangas develop sailing techniques and technologies.
+* An order of humans forms that intends to drive out corruption and evil from their city. Some refugee and defector humans spread across the continent in the wake of the dragon attack on their city.
+### Years 5001 - 5101:
+* A subrace springs forth from the mixing of kanga and dragonborn cultures and peoples, the dracaroos.
+* The volcano in the north becomes host to a new race of magmoids.
+* The centaur civilization has mastered music to the point of weaponizing it.
+* As the warforged have existed for a couple hundred years with no call to fight, they have started to experiment and gain expertise in the fine arts.
+* Murica begins to move towards a more neutral alignment with a +1.
+* An order of monks build a monastery in Draconis with the intention to welcome individuals from all over the continent to better the world and guard the city.
+* Dwarves reach out to Murica and help the humans create a stronger, more fortified community.
+* The south-eastern human settlement advances and learns magic from the pixies in the weird bog.
+## THIRD AGE
