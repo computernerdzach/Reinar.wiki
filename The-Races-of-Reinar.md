@@ -24,8 +24,8 @@ Playable and ~Unplayable~ **Races**, _Subraces_, and _**Hybrid / Manufactured Ra
 * **Pixies**
 * **Reverse Mermaids**
 * **Rock Elementals**
-    * _Dwarves_
     * _Acid Elementals_
+    * _Dwarves_
     * _Sand Shifters_
 * **Tortles**
 
