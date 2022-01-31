@@ -1,7 +1,7 @@
 Playable and ~Unplayable~ **Races**, _Subraces_, and _**Hybrid / Manufactured Races**_:
 * **~Aberrations~**
 * **Centaurs**
-    * _Zebrataurs_
+  * _Zebrataurs_
 * **Dark Ones**
 * ~**Dragons**~
     * _Dragonborn_
