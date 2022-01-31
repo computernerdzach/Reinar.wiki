@@ -1,32 +1,31 @@
-Playable and ~Unplayable~ **Races**, _Subraces_, and *Hybrid Races*:
-* ~Aberrations~
-    * Half-Aberrations (shared w/Humans)
-* Centaurs
-    * Zebrataurs
-* Dark Ones
-* ~Dragons~
-    * Dragonborn
-        * Dracaroos (shared w/Kanga)
-    * ~Flightless Dragons~
-        * Kobolds
-    * Warforged
-* Ents
-* Highlings
-    * Flylings
-    * Humans
-        * Half-Aberrations (shared w/Aberrations)
-* Ice Giants
-* Illithid
-* Kangas
-    * Dracaroos (shared w/Dragonborn)
-* Magmoids
-* Mogogol
-* Pixies
-* Reverse Mermaids
-* Rock Elementals
-    * Dwarves
-    * Acid Elementals
-    * Sand Shifters
-* Rythyx
-* Tortles
+Playable and ~Unplayable~ **Races**, _Subraces_, and _**Hybrid / Manufactured Races**_:
+* **~Aberrations~**
+* **Centaurs**
+    * _Zebrataurs_
+* **Dark Ones**
+* ~**Dragons**~
+    * _Dragonborn_
+        * _**Dracaroos **_ (Dragonborn / Kanga)
+        * _Kobolds_
+    * ~_Flightless Dragons_~
+    * _Warforged_
+* **Ents**
+* **Highlings**
+    * _Flylings_
+    * _Humans_
+* **Ice Giants**
+* **Illithid**
+    * _**Half-Aberrations**_ (Human / Aberration)
+    * _**Rythyx**_ (Genetic meshing experimentation by Illithid)
+* **Kangas**
+    * _**Dracaroos**_ (Dragonborn / Kanga)
+* **Magmoids**
+* **Mogogol**
+* **Pixies**
+* **Reverse Mermaids**
+* **Rock Elementals**
+    * _Dwarves_
+    * _Acid Elementals_
+    * _Sand Shifters_
+* **Tortles**
 
