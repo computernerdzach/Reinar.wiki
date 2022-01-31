@@ -1,4 +1,4 @@
-Playable and ~Unplayable~ Races and Subraces:
+Playable and ~Unplayable~ **Races**, _Subraces_, and *Hybrid Races*:
 * ~Aberrations~
     * Half-Aberrations (shared w/Humans)
 * Centaurs
