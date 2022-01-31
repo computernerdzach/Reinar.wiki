@@ -5,8 +5,8 @@ Playable and ~Unplayable~ Races and Subraces:
     * Zebrataurs
 * Dark Ones
 * ~Dragons~
-    * Dracaroos (shared w/Kanga)
     * Dragonborn
+        * Dracaroos (shared w/Kanga)
     * ~Flightless Dragons~
         * Kobolds
     * Warforged
