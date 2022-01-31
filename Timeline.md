@@ -112,7 +112,7 @@ Feel free to expand on the points, add specific years, and order events in ways 
 * The human city of Murica is further corrupted to a -2 alignment. In these trying times, an avatar in the form of a diplomat comes to popularity.
 * Kangas develop sailing techniques and technologies.
 * An order of humans forms that intends to drive out corruption and evil from their city. Some refugee and defector humans spread across the continent in the wake of the dragon attack on their city.
-### Years 5001 - 5101:
+### Years 5001 - 5100:
 * A subrace springs forth from the mixing of kanga and dragonborn cultures and peoples, the dracaroos.
 * The volcano in the north becomes host to a new race of magmoids.
 * The centaur civilization has mastered music to the point of weaponizing it.
@@ -122,3 +122,41 @@ Feel free to expand on the points, add specific years, and order events in ways 
 * Dwarves reach out to Murica and help the humans create a stronger, more fortified community.
 * The south-eastern human settlement advances and learns magic from the pixies in the weird bog.
 ## THIRD AGE
+### Years 5101 - 5105:
+* South-eastern human settlement creates a sorceror's guild and erects a tower.
+* Murica grows larger.
+* North-eastern human settlement near the ice starts crops and farming.
+* A railway connects Murica to the Centaurs.
+* Dragon monks send agents to cities across the continent, setting up small presences.
+* Catastrophe! The acid river cuts a new path and blocks access to the dwarven mines.
+* Highlings develop a vacuum tube system to bring water from down below up to the highlands.
+* The mogogols gain a +1 alignment, becoming generally good creatures.
+### Years 5106 - 5110:
+* The human sorceror village in the south-east achieves war magic.
+* A queen of the tortles emerges.
+### Years 5111 - 5115:
+* Catastrophe: Out of nowhere, a huge, dark purple, second moon appears.
+* Draconis hurriedly constructs an astronomical observatory to investigate this second moon and the potential implications.
+* Draconis create an order encouraging all the peoples of Reinar to join in the pursuit of getting to the moon.
+* Draconis avatar commands the city to work towards getting into space and eventually to the moon, expanding and boosting technology.
+* Under the guidance of the tortle queen, a tortle city is founded.
+* Catastrophe: A meteor, perhaps originating from the new moon, strikes the sorceror's tower in the south-east.
+* The farming city in the north-east creates a biodome to help with crop production and quality.
+* The order of sorcerors find iridium in the meteorite that struck their tower. Shares of this bounty are offered to draconis to assist in the endeavor to reach space.
+### Years 5116 - 5120:
+* The dark ones move up to +2 alignment and create a library network collecting the shared histories of the above and below ground societies.
+* Aberrations occupy the new moon.
+### Years 5121 - 5125:
+* Microbial life on the meteor infects humans in the sorceror village, creating a subrace of half-aberrations. These creatures cannot procreate, but rather infect other hosts.
+* The aberrations of the dark moon invade the planet, with the illithid creating a city in the southern frozen mountain.
+* A head historian stands out among the dark ones as an avatar.
+* Murica begins to welcome more races into its borders.
+* Centaurs establish a foothold in the newly expanded city of Murica.
+### Years 5126 - 5130:
+* A new race of abomination is created by the illithid: part bird, part snake, part cat, part human. This race is called the Rythyx, and can be assembled from many different combinations of creatures.
+* The Rythyx inhabit an underground level of the city called Thom Yorke.
+* The frozen area in the south-west is enshrouded with fog.
+* Utilizing their Rythyx methods, the illithid begin to capture people, creating clones of them to be used as infiltrators and spies.
+* The illithid establish contact with the outside world, but never let anyone in. They are thought of as human-ish.
+* The illithid establish the trade of genetic engineering, including genetic manipulation and cloning. Now that they are established, they will offer sale of the clones to customers willing to pay a steep fee.
+* The dwarves establish a universal monetary system and create the first banks.
