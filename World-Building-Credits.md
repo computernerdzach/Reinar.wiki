@@ -1,4 +1,4 @@
-### This world was lovingly and curiously designed and built by:
+This world was lovingly and curiously designed and built by:
 * Addison
 * Andrew
 * Aubrey
