@@ -7,3 +7,5 @@ Several hundreds of years later, as some of the Highlings who have ventured down
 The city of Highflats sees the advent of the HairyKuckle Dynasty, a wealthy and powerful Highling family with the intention of building Highflats into a highly developed society through the development of tinkering and engineering. Within the next century, the Highlings would establish a powered rail system, much like that of the Dragons' creation, but with an chain driven lift, much like German mountain coasters. This lift is also powered by the windmill in Highflats. 
 
 A couple hundred years after that, a railway connecting the Highlings with the Dwarves is built. By the early 5000's, the Highlings have perfected a vacuum system that pulls water up through tubes from below the highlands.
+
+## Race stats, traits, mechanics
