@@ -10,7 +10,7 @@ Playable and ~Unplayable~ **Races**, _Subraces_, and _**Hybrid / Manufactured Ra
 * ~_Flightless Dragons_~
 * _Warforged_
 ### **Ents**
-### _Half-Aberrations_ (human host / aberration parasite) infection
+### _**Half-Aberrations**_ (human host / aberration parasite) infection
 ### **[Highlings](https://github.com/computernerdzach/Reinar/wiki/Highlings)**
 * _Flylings_
 * _Humans_
