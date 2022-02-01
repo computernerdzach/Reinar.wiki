@@ -10,7 +10,7 @@ Playable and ~Unplayable~ **Races**, _Subraces_, and _**Hybrid / Manufactured Ra
 * ~_Flightless Dragons_~
 * _Warforged_
 ### **Ents**
-### **Highlings**
+### **[Highlings](https://github.com/computernerdzach/Reinar/wiki/Highlings)**
 * _Flylings_
 * _Humans_
 ### **Ice Giants**
