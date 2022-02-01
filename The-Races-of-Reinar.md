@@ -10,12 +10,12 @@ Playable and ~Unplayable~ **Races**, _Subraces_, and _**Hybrid / Manufactured Ra
 * ~_Flightless Dragons_~
 * _Warforged_
 ### **Ents**
+### _**Half-Aberrations**_ (Human / Aberration) - host / parasite infection
 ### **[Highlings](https://github.com/computernerdzach/Reinar/wiki/Highlings)**
 * _Flylings_
 * _Humans_
 ### **Ice Giants**
 ### **Illithid**
-* _**Half-Aberrations**_ (Human / Aberration)
 * _**Rythyx**_ (Genetic meshing experimentation by Illithid)
 ### **Kangas**
 * _**Dracaroos**_ (Dragonborn / Kanga)
