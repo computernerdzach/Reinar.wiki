@@ -5,8 +5,8 @@ Playable and ~Unplayable~ **Races**, _Subraces_, and _**Hybrid / Manufactured Ra
 # **Dark Ones**
 # ~**Dragons**~
 ## _Dragonborn_
-    ###  _**Dracaroos**_ (Dragonborn / Kanga)
-    ### _Kobolds_
+###  _**Dracaroos**_ (Dragonborn / Kanga)
+### _Kobolds_
 * ~_Flightless Dragons_~
 * _Warforged_
 ### **Ents**
