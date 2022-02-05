@@ -1,12 +1,12 @@
 Playable and ~Unplayable~ **Races**, _Subraces_, and _**Hybrid / Manufactured Races**_:
-### **~Aberrations~**
-### **Centaurs**
-* _Zebrataurs_
-### **Dark Ones**
-### ~**Dragons**~
-* _Dragonborn_
-    * _**Dracaroos**_ (Dragonborn / Kanga)
-    * _Kobolds_
+# **~Aberrations~**
+# **Centaurs**
+## * _Zebrataurs_
+# **Dark Ones**
+# ~**Dragons**~
+## * _Dragonborn_
+    ### * _**Dracaroos**_ (Dragonborn / Kanga)
+    ### * _Kobolds_
 * ~_Flightless Dragons_~
 * _Warforged_
 ### **Ents**
