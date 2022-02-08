@@ -1,4 +1,4 @@
-Playable and ~Unplayable~ **Races**, _Subraces_, and _**Hybrid / Manufactured Races**_:
+Playable and ~Unplayable~ **Races**, _Subraces_, and _**Hybrid / Manufactured Races**_ of [Reinar](https:  github.com computernerdzach Reinar wiki Reinar):
 ### **~Aberrations~**
 ### **Centaurs**
  _Zebrataurs_
