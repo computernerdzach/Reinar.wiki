@@ -1,7 +1,31 @@
 This world was lovingly and curiously designed and built by:
-* Addison
-* _Andrew_
-* **Aubrey**
-* _**Cadence**_
-* # Devin
-* ## Zach
+### * Addison
+## I'm most proud of:
+*
+## I would like to see:
+*
+### * Andrew
+## I'm most proud of:
+*
+## I would like to see:
+*
+### * Aubrey
+## I'm most proud of:
+*
+## I would like to see:
+*
+### * Cadence
+## I'm most proud of:
+*
+## I would like to see:
+*
+### * Devin
+## I'm most proud of:
+*
+## I would like to see:
+*
+### * Zach
+## I'm most proud of:
+*
+## I would like to see:
+*
