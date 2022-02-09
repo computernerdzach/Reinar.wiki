@@ -1,13 +1,13 @@
 This world was lovingly and curiously designed and built by:
-# Addison
-## I'm most proud of:
+### Addison
+I'm most proud of:
 *
-## I would like to see:
+I would like to see:
 *
-# Andrew
-## I'm most proud of:
+### Andrew
+I'm most proud of:
 *
-## I would like to see:
+I would like to see:
 *
 # Aubrey
 ## I'm most proud of:
