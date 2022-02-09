@@ -26,7 +26,7 @@ This world was lovingly and curiously designed and built by:
 *
 # Zach
 ## I'm most proud of:
-* The flylings
-* The windmill-driven drive shaft of Highflats
+* The [flylings.](https://github.com/computernerdzach/Reinar/wiki/Flylings)
+* The windmill-driven drive shaft of [Highflats.](https://github.com/computernerdzach/Reinar/wiki/Highflats)
 ## I would like to see:
 * The centaurs and pixies develop further
