@@ -29,4 +29,4 @@ This world was lovingly and curiously designed and built by:
 * The [flylings.](https://github.com/computernerdzach/Reinar/wiki/Flylings)
 * The windmill-driven drive shaft of [Highflats.](https://github.com/computernerdzach/Reinar/wiki/Highflats)
 ## I would like to see:
-* The centaurs and pixies develop further
+* The centaurs and pixies develop further.
