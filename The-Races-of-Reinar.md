@@ -8,12 +8,11 @@ _Dragonborn_
 * _**Dracaroos**_ (Dragonborn / Kanga)
 *  _Kobolds_
 ~_Flightless Dragons_~
-### _Warforged_
 ### **Ents**
 ### _**Half-Aberrations**_ (human host / aberration parasite) infection
 ### **[Highlings](https://github.com/computernerdzach/Reinar/wiki/Highlings)**
-* [_Flylings_](https://github.com/computernerdzach/Reinar/wiki/Flylings)
-* _Humans_
+[_Flylings_](https://github.com/computernerdzach/Reinar/wiki/Flylings)
+_Humans_
 ### **Ice Giants**
 ### **Illithid**
 _**Rythyx**_ (Genetic meshing experimentation by Illithid)
@@ -28,4 +27,5 @@ _Acid Elementals_
 _Dwarves_
 _Sand Shifters_
 ### **Tortles**
+### _Warforged_
 
