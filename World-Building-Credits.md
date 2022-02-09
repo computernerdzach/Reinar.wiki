@@ -1,8 +1,10 @@
 This world was lovingly and curiously designed and built by:
 ### Addison
 I'm most proud of:
+
 *
 I would like to see:
+
 *
 ### Andrew
 I'm most proud of:
