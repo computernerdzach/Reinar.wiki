@@ -1,7 +1,7 @@
 This world was lovingly and curiously designed and built by:
 * Addison
-* Andrew
-* Aubrey
-* Cadence
-* Devin
-* Zach
+* _Andrew_
+* **Aubrey**
+* _**Cadence**_
+* # Devin
+* ## Zach
