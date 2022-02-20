@@ -6,6 +6,6 @@ Learn about all of the [races](https://github.com/computernerdzach/Reinar/wiki/T
 
 Review the historical [timeline](https://github.com/computernerdzach/Reinar/wiki/Timeline).
 
-Explore the different [locations](https://github.com/computernerdzacy/Reinar/wiki/Locations).
+Explore the different [locations](https://github.com/computernerdzach/Reinar/wiki/Locations).
 
 Get to know the [world builders.](https://github.com/computernerdzach/Reinar/wiki/World-Building-Credits)
