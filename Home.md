@@ -8,4 +8,4 @@ Review the historical [timeline](https://github.com/computernerdzach/Reinar/wiki
 
 Explore the different [locations](https://github.com/computernerdzach/Reinar/wiki/Locations).
 
-Get to know the [world builders.](https://github.com/computernerdzach/Reinar/wiki/World-Building-Credits)
+Get to know the [world builders](https://github.com/computernerdzach/Reinar/wiki/World-Building-Credits).
