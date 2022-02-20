@@ -1,4 +1,4 @@
-# Cities and Districts / Wards
+# Regions, Cities, and Districts / Wards
 ## Highlands
 ### [Highflats](https://github.com/computernerdzach/Reinar/wiki/Highflats)
 ## Reinar Center
