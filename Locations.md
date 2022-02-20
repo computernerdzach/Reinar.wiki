@@ -1,6 +1,9 @@
-## Cities and Districts / Wards
+# Cities and Districts / Wards
+## Highlands
+### [Highflats](https://github.com/computernerdzach/Reinar/wiki/Highflats)
+## Reinar Center
+### [Murica](https://github.com/computernerdzach/Reinar/wiki/Murica)
+## Western Islands
 ### [Derag](https://github.com/computernerdzach/Reinar/wiki/Derag)
 * [Nōgyō](https://github.com/computernerdzach/Reinar/wiki/Nogyo)
 * [Seizō](https://github.com/computernerdzach/Reinar/wiki/Seizo)
-### [Highflats](https://github.com/computernerdzach/Reinar/wiki/Highflats)
-### [Murica](https://github.com/computernerdzach/Reinar/wiki/Murica)
