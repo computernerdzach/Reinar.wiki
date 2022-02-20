@@ -1,4 +1,5 @@
-## These are the points of interest on the Continent of Reinar.
+# Points of interest on the Continent of Reinar.
+## Cities and Districts
 ### [Derag](https://github.com/computernerdzach/Reinar/wiki/Derag)
 * [Nōgyō](https://github.com/computernerdzach/Reinar/wiki/Nogyo)
 * [Seizō](https://github.com/computernerdzach/Reinar/wiki/Seizo)
