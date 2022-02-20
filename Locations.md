@@ -1,0 +1,5 @@
+### These are the points of interest on the Continent of Reinar.
+* [Derag](https://github.com/computernerdzach/Reinar/wiki/Derag)
+** [Nōgyō] (https://github.com/computernerdzach/Reinar/wiki/Nogyo)
+** [Seizō] (https://github.com/computernerdzach/Reinar/wiki/Seizo)
+* [Highflats](https://github.com/computernerdzach/Reinar/wiki/Highflats)
