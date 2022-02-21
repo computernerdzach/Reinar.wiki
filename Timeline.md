@@ -31,10 +31,10 @@ Feel free to expand on the points, add specific years, and order events in ways 
 ### Years 2501 - 3000:
 * River deltas and springs develop in the north-eastern corner of Reinar.
 * The frozen mountains in the south-west grow to begin blocking off that corner of the continent.
-* Dragon race creates an order dedicated to knowledge, builds a city (Draconis?) with a +1 alignment, and boosts the city's alignment to +2.
+* Dragon race creates an order dedicated to knowledge, builds a city (Derag) with a +1 alignment, and boosts the city's alignment to +2.
 ### Years 3001 - 3500:
 * A giant hole appears in the ground in the lower mid-west.
-* A large forest, bordered by a lake on it's northern side, rests along the west coast, just south-east of Draconis.
+* A large forest, bordered by a lake on it's northern side, rests along the west coast, just south-east of Derag.
 * An ice shelf develops along the northern most coastline, with icy mountains trailing down the land to the south and west.
 * The giant hole has water begin to flow up and out of it, seemingly against gravity, creating a large lake around what is now an island.
 * The lake being filled with water from the hole erodes a river moving south, spilling out into the sea.
@@ -42,19 +42,19 @@ Feel free to expand on the points, add specific years, and order events in ways 
 ### Years 3501 - 4000: 
 * The frozen mountains in the south expand, effectively cutting off access to the south-western tip.
 * In the east, a bog appears along the western edge of the southern coast.
-* Draconis, seeking to leave the world a better place than they found it, increases the city alignment to +3.
+* Derag, seeking to leave the world a better place than they found it, increases the city alignment to +3.
 ## **SECOND AGE**
 ### Years 4001 - 4100:
 * A race of highlings (very much like halflings) settles on the high windy plains, and begin harnessing the the powerful breeze for sport, allowing them to glide with large ride-able kites.
 * A race of rock elementals springs forth in the central-eastern mountains, their city advances and they pioneer alchemy.
 * A race of centaurs settles south of the west-coast forest.
-* The dragons of Draconis create a subrace of dragonborn. 
-* Draconis gains expert knowledge in engineering.
-* Draconis' civilization advances, harnessing and pioneering wild magic.
+* The dragons of Derag create a subrace of dragonborn. 
+* Derag gains expert knowledge in engineering.
+* Derag ' civilization advances, harnessing and pioneering wild magic.
 ### Years 4101 - 4200:
-* Draconis erects an academy of magic and science, gaining expert knowledge in both.
-* Draconis build an airship yard.
-* The dragons of draconis command the dragonborn to go out and explore the world.
+* Derag erects an academy of magic and science, gaining expert knowledge in both.
+* Derag build an airship yard.
+* The dragons of Derag command the dragonborn to go out and explore the world.
 * After the last 100-200 years of playing in the sky, a subrace of Highlings called Flylings develops, with webbing between their phalanges, in their armpits, and their groins, allowing them to glide like sugar gliders without the help of any technology.
 * Halflings and Flylings establish an official city named Highflats. 
 * An enormous windmill is constructed, and by means of a long, continuous drive-shaft that runs through the middle of town, powering machines and equipment for the inhabitants of the city. (Think of an old factory, where all the machines have rubber belts that connect to one drive-shaft that runs the length of the factory.)
@@ -66,7 +66,7 @@ Feel free to expand on the points, add specific years, and order events in ways 
 * Due to the acidic vapors wafting over the mountains where the rock elementals reside, a subrace of acid elementals springs forth.
 * The island in the middle of the lake in the south births a race of ents.
 * The dwarven city, noting the acidic vapors, is advanced to now have expert knowledge in poisons and toxins.
-* The city of Draconis advances, and volcanic deposits from across the sea assemble into floating islands above it. As a result of preparing these islands to host life, the city gains an expert knowledge of terraforming.
+* The city of Derag advances, and volcanic deposits from across the sea assemble into floating islands above it. As a result of preparing these islands to host life, the city gains an expert knowledge of terraforming.
 * A race of pixies populate the central area of the strange bog in the south-east.
 * A race of mogogol take residence in the area north-east, in the lakes west of the river deltas.
 * The mogogol build underwater cities where the lakes expand underground.
@@ -74,13 +74,13 @@ Feel free to expand on the points, add specific years, and order events in ways 
 ### Years 4301 - 4400:
 * The centaur race sees an offshoot in a sub-race of zebrataurs.
 * Near the arid south-western peninsula, a colony of tortles appears.
-* On the north-western peninsula, nearest to Draconis, is a colony of kangas.
+* On the north-western peninsula, nearest to Derag, is a colony of kangas.
 * The dragonborn, a subrace of dragons, create a subrace of their own in kobolds.
 * The centaurs create an order dedicated to healing, gaining expert knowledge of the use of herbs and other  plants for medicinal uses.
 * A race of darkones appears near the giant hole with the upward flowing water, though it is believed they occupy many areas on the map due to an underground network of caverns and tunnels.
 ### Years 4401 - 4500:
-* Catastrophe strikes Draconis as one of the floating islands crashes down on the city below.
-* An avatar is created (ANDREW FILL THIS IN), commanding the city of Draconis to expand and build rails over sea to the kangas, connecting the societies. This opens trade routes, and Kangas and Dragonborn begin to freely mingle into each other's societies.
+* Catastrophe strikes Derag as one of the floating islands crashes down on the city below.
+* An avatar is created (ANDREW FILL THIS IN), commanding the city of Derag to expand and build rails over sea to the kangas, connecting the societies. This opens trade routes, and Kangas and Dragonborn begin to freely mingle into each other's societies.
 * Avatar, first rock elemental to come out of the mountains, serves as avatar to both Dwarves and Rock Elementals, who is the Ambassador of the mountain range. Avatar creates order of coal transportation / rail engineers.
 ### Years 4501 - 4600:
 * The dragons build a railway over the sea, connecting their island with the kanga community. Upon making contact, the dragons help the kangas build their community into a city.
@@ -118,7 +118,7 @@ Feel free to expand on the points, add specific years, and order events in ways 
 * The centaur civilization has mastered music to the point of weaponizing it.
 * As the warforged have existed for a couple hundred years with no call to fight, they have started to experiment and gain expertise in the fine arts.
 * Murica begins to move towards a more neutral alignment with a +1.
-* An order of monks build a monastery in Draconis with the intention to welcome individuals from all over the continent to better the world and guard the city.
+* An order of monks build a monastery in Derag with the intention to welcome individuals from all over the continent to better the world and guard the city.
 * Dwarves reach out to Murica and help the humans create a stronger, more fortified community.
 * The south-eastern human settlement advances and learns magic from the pixies in the weird bog.
 ## THIRD AGE
@@ -136,13 +136,13 @@ Feel free to expand on the points, add specific years, and order events in ways 
 * A queen of the tortles emerges.
 ### Years 5111 - 5115:
 * Catastrophe: Out of nowhere, a huge, dark purple, second moon appears.
-* Draconis hurriedly constructs an astronomical observatory to investigate this second moon and the potential implications.
-* Draconis create an order encouraging all the peoples of Reinar to join in the pursuit of getting to the moon.
-* Draconis avatar commands the city to work towards getting into space and eventually to the moon, expanding and boosting technology.
+* Derag hurriedly constructs an astronomical observatory to investigate this second moon and the potential implications.
+* Derag create an order encouraging all the peoples of Reinar to join in the pursuit of getting to the moon.
+* Derag avatar commands the city to work towards getting into space and eventually to the moon, expanding and boosting technology.
 * Under the guidance of the tortle queen, a tortle city is founded.
 * Catastrophe: A meteor, perhaps originating from the new moon, strikes the sorceror's tower in the south-east.
 * The farming city in the north-east creates a biodome to help with crop production and quality.
-* The order of sorcerors find iridium in the meteorite that struck their tower. Shares of this bounty are offered to draconis to assist in the endeavor to reach space.
+* The order of sorcerors find iridium in the meteorite that struck their tower. Shares of this bounty are offered to Derag to assist in the endeavor to reach space.
 ### Years 5116 - 5120:
 * The dark ones move up to +2 alignment and create a library network collecting the shared histories of the above and below ground societies.
 * Aberrations occupy the new moon.
