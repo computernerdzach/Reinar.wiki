@@ -7,5 +7,5 @@
 ## Coldfoot - The Frozen South
 ## Heart - Reinar Center
 ### [Murica](https://github.com/computernerdzach/Reinar/wiki/Murica)
-## The Highlands
+## Upper Plains - The Highlands
 ### [Highflats](https://github.com/computernerdzach/Reinar/wiki/Highflats)
