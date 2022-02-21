@@ -11,4 +11,4 @@ This wiki aims to record the timeline leading up to now, and will include articl
 3. Reinar is unique in its diverse collection of races and peoples. Among some of the traditionally playable races, we have incorporated Centaurs (and a subrace of Zebrataurs), Flylings (a gliding halfling, like a sugarglider), Faeries, Rythyx, Half-Aberrations, and Deep-ones.
 4. Many aspects of the map and lore are largely unexplored, and as such will be filled in with our adventures!
 
-![](https://user-images.githubusercontent.com/45415247/150239511-b1b32d66-08ce-49d1-835f-e8d07a9e9f69.png)
+![](https://github.com/computernerdzach/Reinar/blob/main/ab735a5e7f.jpg)
