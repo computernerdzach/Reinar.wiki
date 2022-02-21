@@ -1,11 +1,11 @@
 # Regions, Cities, and Districts / Wards
-## Derag - Western Islands
+## Western Islands (not yet named)
 ### [Derag](https://github.com/computernerdzach/Reinar/wiki/Derag)
 * [Nōgyō](https://github.com/computernerdzach/Reinar/wiki/Nogyo)
 * [Seizō](https://github.com/computernerdzach/Reinar/wiki/Seizo)
-## Coldhelm - The Frozen North
-## Coldboot - The Frozen South
-## Heart - Reinar Center
+## The Frozen North (not yet named)
+## The Frozen South (not yet named)
+## Reinar Center (not yet named)
 ### [Murica](https://github.com/computernerdzach/Reinar/wiki/Murica)
-## Highwind - The Highlands
+## The Highlands (not yet named)
 ### [Highflats](https://github.com/computernerdzach/Reinar/wiki/Highflats)
