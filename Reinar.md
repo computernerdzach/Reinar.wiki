@@ -1,6 +1,6 @@
 ## Welcome to the Reinar wiki!
 Reinar is a continent surrounded by the sea, with a small collection of islands to the north-west. 
-This wiki aims to record the timeline leading up to now, and will include articles on relevant topics, such as [races](https://github.com/computernerdzach/Reinar/wiki/The-Races-of-Reinar), [locations](https://github.com/computernerdzach/Reinar/wiki/Reinar/Locations), [events](https://github.com/computernerdzach/Reinar/wiki/Reinar/Timeline), historical figures, etc.
+This wiki aims to record the timeline leading up to now, and will include articles on relevant topics, such as [races](https://github.com/computernerdzach/Reinar/wiki/The-Races-of-Reinar), [locations](https://github.com/computernerdzach/Reinar/wiki/Reinar/Locations), [events](https://github.com/computernerdzach/Reinar/wiki/Timeline), historical figures, etc.
 
 ![](https://github.com/computernerdzach/Reinar/blob/main/ab735a5e7f.jpg)
 
