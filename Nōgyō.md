@@ -1,0 +1,1 @@
+Nōgyō is a floating island agricultural ward of [Derag](https://github.com/computernerdzach/Reinar/wiki/Derag). It consists mostly of small, privately owned farms as well as homes.
