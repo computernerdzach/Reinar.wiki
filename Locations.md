@@ -1,8 +1,8 @@
 # Regions, Cities, and Districts / Wards
 ## Western Islands (not yet named)
 ### [Derag](https://github.com/computernerdzach/Reinar/wiki/Derag)
-* [Nōgyō](https://github.com/computernerdzach/Reinar/wiki/Nogyo)
-* [Seizō](https://github.com/computernerdzach/Reinar/wiki/Seizo)
+* [Nōgyō](https://github.com/computernerdzach/Reinar/wiki/Nōgyō)
+* [Seizō](https://github.com/computernerdzach/Reinar/wiki/Seizō)
 ## The Frozen North (not yet named)
 ## The Frozen South (not yet named)
 ## Reinar Center (not yet named)
