@@ -3,8 +3,8 @@
 ### [Derag](https://github.com/computernerdzach/Reinar/wiki/Derag)
 * [Nōgyō](https://github.com/computernerdzach/Reinar/wiki/Nogyo)
 * [Seizō](https://github.com/computernerdzach/Reinar/wiki/Seizo)
-## The Frozen North
-## The Frozen South
+## Coldhelm - The Frozen North
+## Coldfoot - The Frozen South
 ## Heart - Reinar Center
 ### [Murica](https://github.com/computernerdzach/Reinar/wiki/Murica)
 ## The Highlands
