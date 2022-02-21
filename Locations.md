@@ -4,7 +4,7 @@
 * [Nōgyō](https://github.com/computernerdzach/Reinar/wiki/Nogyo)
 * [Seizō](https://github.com/computernerdzach/Reinar/wiki/Seizo)
 ## Coldhelm - The Frozen North
-## Coldfoot - The Frozen South
+## Coldboot - The Frozen South
 ## Heart - Reinar Center
 ### [Murica](https://github.com/computernerdzach/Reinar/wiki/Murica)
 ## Highwind - The Highlands
