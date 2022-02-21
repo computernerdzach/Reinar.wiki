@@ -1,0 +1,1 @@
+Seizō is a floating island industrial ward of [Derag](https://github.com/computernerdzach/Reinar/wiki/Derag). It primarily consists of research laboratories, small-scale manufacturing facilities, warehouses, and a small amount of offices.
