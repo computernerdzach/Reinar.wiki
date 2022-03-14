@@ -22,4 +22,4 @@ A couple hundred years after that, a railway connecting the Highlings with the D
 
 **Brave** - You have advantage on saving throws against being frightened.
 
-**Highling Nimbleness - You can move through the space of any creature that is of a size larger than yours.
+**Highling Nimbleness** - You can move through the space of any creature that is of a size larger than yours.
