@@ -5,4 +5,4 @@ A subrace of [Highlings](github.com/computernerdzach/Reinar/wiki/Highlings), Fly
 |Ability Score Increase|STR + 1|
 |Feature               |Gliding|
 
-**Gliding** - Due to their naturally evolved anatomy, Flylings can take advantage of their flaps when taking to the sky. Use of their flaps grant Highlings the ability to float downward 60 feet per round for a minute with no fall damage. If the Flyling charges 10 feet in a straight line before gliding, they can travel their reaming movement horizontally while simultaneously descending the aforementioned 60 feet.
+**Gliding** - Due to their naturally evolved anatomy, Flylings can take advantage of their flaps when taking to the sky. Use of their flaps grant Highlings the ability to float downward 60 feet per round for a minute with no fall damage. If the Flyling charges 10 feet in a straight line before gliding, they can travel their remaining movement horizontally while simultaneously descending the aforementioned 60 feet.
