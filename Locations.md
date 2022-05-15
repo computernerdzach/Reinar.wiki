@@ -4,6 +4,7 @@
 ## The Highlands (not yet named)
 ### [Highflats](https://github.com/computernerdzach/Reinar/wiki/Highflats)
 ## Reinar Center (not yet named)
+### [Neldurol](https://github.com/computernerdzach/Reinar/wiki/Neldurol)
 ### [Murica](https://github.com/computernerdzach/Reinar/wiki/Murica)
 ## Western Islands (not yet named)
 ### [Derag](https://github.com/computernerdzach/Reinar/wiki/Derag)
