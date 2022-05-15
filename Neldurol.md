@@ -1,0 +1,1 @@
+Dwarven mining city at the base of (some) Mountain. Produces gems and ore. There is a major shipping yard near the city as well. Typically dwarves are the predominant race, though Humans and Highlings aren’t completely unheard of, and occasionally Dragonborn show up in their airships. Most other races are rarely, if ever, seen around Neldurol.
