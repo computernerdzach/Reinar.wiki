@@ -13,6 +13,6 @@
 
 ![Zones of Reinar](https://github.com/computernerdzach/Reinar/blob/main/zones_ab735a5e7fb.jpg)
 
-Proposed Regions:
+# Proposed Regions:
 ### The Eastern Wastes
 ### The Southern Peninsula
