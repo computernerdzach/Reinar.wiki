@@ -1,2 +1,3 @@
 Dwarven mining city at the base of Mount Ain. Produces gems and ore. There is a major shipping yard near the city as well. Typically dwarves are the predominant race, though Humans and Highlings aren’t completely unheard of, and occasionally Dragonborn show up in their airships. Most other races are rarely, if ever, seen around Neldurol.
+
 Travel to and from Neldurol includes rails, roads, and the occasional airship. The dwarves here survive by trading precious gems and ores for food and water, standard clothing (nothing armored), And many other trade goods not available at the base of the mountains.
