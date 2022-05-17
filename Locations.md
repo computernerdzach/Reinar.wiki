@@ -5,7 +5,7 @@
 ## The Frozen South (not yet named)
 ## The Highlands (not yet named)
 ### [Highflats](https://github.com/computernerdzach/Reinar/wiki/Highflats)
-## Reinar Center (not yet named)
+## Reinar Center (not yet named) -- PROPOSE Western Reinar or Reinar West
 ### [Murica](https://github.com/computernerdzach/Reinar/wiki/Murica)
 ## The Southern Peninsula
 ## Western Islands (not yet named)
