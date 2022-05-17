@@ -1,3 +1,5 @@
 The small Kanga community flourished near the western coast of Reinar for a few hundred years before emissaries from Derag began to establish an official foothold in the local area. This alliance meant quick progress for the Kangas who had access to new resources and funding. 
+![Kanga City](https://github.com/computernerdzach/Reinar/blob/main/HD-wallpaper-fantasy-village-house-living-space-town-home-homes-fantasy-water-mountains-tower-nautre-village.jpg)
 
 Soon they became the maritime authority in the area, with no other communities contesting boundaries in the water nearby. As a result, Kanga City now has a bustling naval and trade presence in the water, and commands a certain level of respect that was unheard of for such a small community.
+![Dock Yard](https://github.com/computernerdzach/Reinar/blob/main/CCxgcXd.jpeg)
