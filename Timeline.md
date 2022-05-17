@@ -121,7 +121,7 @@ Feel free to expand on the points, add specific years, and order events in ways 
 * An order of monks build a monastery in Derag with the intention to welcome individuals from all over the continent to better the world and guard the city.
 * Dwarves reach out to Murica and help the humans create a stronger, more fortified community.
 * The south-eastern human settlement advances and learns magic from the pixies in the weird bog.
-## **MODERN ERA - Age of Community**
+## **MODERN ERA - AGE OF CATASTROPHE**
 ### Years 5101 - 5105:
 * South-eastern human settlement creates a sorceror's guild and erects a tower.
 * Murica grows larger.
