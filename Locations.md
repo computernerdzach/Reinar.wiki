@@ -6,6 +6,7 @@
 ## The Highlands (not yet named)
 ### [Highflats](https://github.com/computernerdzach/Reinar/wiki/Highflats)
 ## Reinar Center (not yet named) -- PROPOSE Western Reinar or Reinar West
+### [Kanga City (not yet named)](https://github.com/computernerdzach/Reinar/wiki/kanga_city)
 ### [Murica](https://github.com/computernerdzach/Reinar/wiki/Murica)
 ## The Southern Peninsula
 ## Western Islands (not yet named)
