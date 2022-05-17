@@ -2,7 +2,7 @@ A comprehensive timeline of the history of [Reinar](https://github.com/computern
 
 Feel free to expand on the points, add specific years, and order events in ways that are logical or interesting to the narrative.
 
-## **FIRST AGE**
+## **PRE-HISTORIC AGE - THE AGE OF NATURE**
 ### Years 0 - 500:
 * The large island in the north-west develops a dramatic set of waterfalls surrounded by lush jungle.
 * Far to the south-west, harsh, snowy climes develop.
@@ -43,7 +43,7 @@ Feel free to expand on the points, add specific years, and order events in ways 
 * The frozen mountains in the south expand, effectively cutting off access to the south-western tip.
 * In the east, a bog appears along the western edge of the southern coast.
 * Derag, seeking to leave the world a better place than they found it, increases the city alignment to +3.
-## **SECOND AGE**
+## **HISTORIC AGE - THE AGE OF CREATURES**
 ### Years 4001 - 4100:
 * A race of highlings (very much like halflings) settles on the high windy plains, and begin harnessing the the powerful breeze for sport, allowing them to glide with large ride-able kites.
 * A race of rock elementals springs forth in the central-eastern mountains, their city advances and they pioneer alchemy.
@@ -121,7 +121,7 @@ Feel free to expand on the points, add specific years, and order events in ways 
 * An order of monks build a monastery in Derag with the intention to welcome individuals from all over the continent to better the world and guard the city.
 * Dwarves reach out to Murica and help the humans create a stronger, more fortified community.
 * The south-eastern human settlement advances and learns magic from the pixies in the weird bog.
-## THIRD AGE
+## **MODERN ERA - Age of Community**
 ### Years 5101 - 5105:
 * South-eastern human settlement creates a sorceror's guild and erects a tower.
 * Murica grows larger.
