@@ -1,11 +1,11 @@
 # Regions, Cities, and Districts / Wards
 ## The Eastern Wastes
+### [Neldurol](https://github.com/computernerdzach/Reinar/wiki/Neldurol)
 ## The Frozen North (not yet named)
 ## The Frozen South (not yet named)
 ## The Highlands (not yet named)
 ### [Highflats](https://github.com/computernerdzach/Reinar/wiki/Highflats)
 ## Reinar Center (not yet named)
-### [Neldurol](https://github.com/computernerdzach/Reinar/wiki/Neldurol)
 ### [Murica](https://github.com/computernerdzach/Reinar/wiki/Murica)
 ## The Southern Peninsula
 ## Western Islands (not yet named)
