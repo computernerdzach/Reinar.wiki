@@ -15,6 +15,8 @@ _Dragonborn_
 
 ### **Ents**
 
+### ~Goblins~
+
 ### _**Half-Aberrations**_ (human host / aberration parasite) infection
 
 ### **[Highlings](https://github.com/computernerdzach/Reinar/wiki/Highlings)**
