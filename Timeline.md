@@ -2,7 +2,7 @@ A comprehensive timeline of the history of [Reinar](https://github.com/computern
 
 Feel free to expand on the points, add specific years, and order events in ways that are logical or interesting to the narrative.
 
-## **PRE-HISTORIC AGE - THE AGE OF NATURE**
+## **PRE-HISTORIC ERA - THE AGE OF NATURE**
 ### Years 0 - 500:
 * The large island in the north-west develops a dramatic set of waterfalls surrounded by lush jungle.
 * Far to the south-west, harsh, snowy climes develop.
@@ -43,7 +43,7 @@ Feel free to expand on the points, add specific years, and order events in ways 
 * The frozen mountains in the south expand, effectively cutting off access to the south-western tip.
 * In the east, a bog appears along the western edge of the southern coast.
 * Derag, seeking to leave the world a better place than they found it, increases the city alignment to +3.
-## **HISTORIC AGE - THE AGE OF CREATURES**
+## **HISTORIC ERA - THE AGE OF CREATURES**
 ### Years 4001 - 4100:
 * A race of highlings (very much like halflings) settles on the high windy plains, and begin harnessing the the powerful breeze for sport, allowing them to glide with large ride-able kites.
 * A race of rock elementals springs forth in the central-eastern mountains, their city advances and they pioneer alchemy.
