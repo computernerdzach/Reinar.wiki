@@ -12,7 +12,7 @@
 ## The Southern Peninsula
 ## Western Islands (not yet named)
 ### [Derag](https://github.com/computernerdzach/Reinar/wiki/Derag)
-<p>* [Nōgyō](https://github.com/computernerdzach/Reinar/wiki/Nōgyō)</p>
+* [Nōgyō](https://github.com/computernerdzach/Reinar/wiki/Nōgyō)
 * [Seizō](https://github.com/computernerdzach/Reinar/wiki/Seizō)
 
 ![Zones of Reinar](https://github.com/computernerdzach/Reinar/blob/main/more_zones_ab735a5e7fb.jpg)
