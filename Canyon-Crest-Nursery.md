@@ -2,4 +2,4 @@ Large bio domes host lush farmlands in the otherwise harshly cold area in the no
 
 The original colony harvested tubers and other hearty vegetables until Derag arrived. Though the tech was useless to them, the diplomatic Deragians (is that what we're calling them?) helped to develop the bio dome technology and techniques that allow modern lush gardens and arboreums, producing fresh stocks of oxygen and food. 
 ![](https://github.com/computernerdzach/Reinar/blob/main/th-1657404980.jpg)
-![](https://github.com/computernerdzach/Reinar/blob/main/th-327054098.jpg)
+![](https://github.com/computernerdzach/Reinar/blob/main/lush_biodome.jpg)
