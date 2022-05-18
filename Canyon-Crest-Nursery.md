@@ -1,0 +1,1 @@
+Large bio domes in host lush farmlands in the otherwise harshly cold area in the northern part of the Highlands.
