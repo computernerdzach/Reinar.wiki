@@ -4,7 +4,7 @@
 ## The Frozen North (not yet named)
 ## The Frozen South (not yet named)
 ## The Highlands (not yet named)
-## [Canyon Crest Nursery](https://github.com/computernerdzach/Reinar/wiki/Canyon-Crest-Nursery)
+### [Canyon Crest Nursery](https://github.com/computernerdzach/Reinar/wiki/Canyon-Crest-Nursery)
 ### [Highflats](https://github.com/computernerdzach/Reinar/wiki/Highflats)
 ## Reinar Center (not yet named) -- PROPOSE Western Reinar or Reinar West
 ### [Kanga City (not yet named)](https://github.com/computernerdzach/Reinar/wiki/kanga_city)
