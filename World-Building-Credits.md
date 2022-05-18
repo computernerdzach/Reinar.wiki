@@ -1,5 +1,5 @@
 This world was lovingly and curiously designed and built by:
-### Addison
+### Stardust
 I'm most proud of:
 
 *
