@@ -7,7 +7,7 @@
 ## The Highlands (not yet named)
 ### [Canyon Crest Nursery](https://github.com/computernerdzach/Reinar/wiki/Canyon-Crest-Nursery)
 ### [Highflats](https://github.com/computernerdzach/Reinar/wiki/Highflats)
-## Reinar Center (not yet named) -- PROPOSE Western Reinar or Reinar West
+## Reinar Center (not yet named)
 ### [Kanga City (not yet named)](https://github.com/computernerdzach/Reinar/wiki/kanga_city)
 ### [Murica](https://github.com/computernerdzach/Reinar/wiki/Murica)
 ## The Southern Peninsula
