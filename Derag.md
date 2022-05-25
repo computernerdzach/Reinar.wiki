@@ -1,3 +1,3 @@
 A magenta paradise with an ancient yet burgeoning metropolis nestled among sheer cliffs and waterfalls. Much of the land and plants are varying shades of pink and magenta, contrasted by beautiful blue and white skies full of floating sub islands. 
 
-Above the metropolis float the different districts of Derag, and they vary in composition and usage. [https://github.com/computernerdzach/Reinar/wiki/N%C5%8Dgy%C5%8D](Nōgyō) and [Seizō](https://github.com/computernerdzach/Reinar/wiki/Seiz%C5%8D) are a couple of examples.
+Above the metropolis float the different districts of Derag, and they vary in composition and usage. [Nōgyō](https://github.com/computernerdzach/Reinar/wiki/N%C5%8Dgy%C5%8D) and [Seizō](https://github.com/computernerdzach/Reinar/wiki/Seiz%C5%8D) are a couple of examples.
