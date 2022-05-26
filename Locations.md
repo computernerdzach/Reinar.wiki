@@ -1,5 +1,5 @@
 # Regions, Cities, and Districts / Wards
-## The Eastern Wastes
+## <u>The Eastern Wastes</u>
 ### [The Crushed Crystal Desert](https://github.com/computernerdzach/Reinar/wiki/Crushed-Crystal-Desert)
 ### [Neldurol](https://github.com/computernerdzach/Reinar/wiki/Neldurol)
 ## The Frozen North (not yet named)
