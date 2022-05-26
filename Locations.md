@@ -2,16 +2,16 @@
 ## <u>The Eastern Wastes</u>
 ### [The Crushed Crystal Desert](https://github.com/computernerdzach/Reinar/wiki/Crushed-Crystal-Desert)
 ### [Neldurol](https://github.com/computernerdzach/Reinar/wiki/Neldurol)
-## The Frozen North (not yet named)
-## The Frozen South (not yet named)
-## The Highlands (not yet named)
+## <u>The Frozen North (not yet named)</u>
+## <u>The Frozen South (not yet named)</u>
+## <u>The Highlands (not yet named)</u>
 ### [Canyon Crest Nursery](https://github.com/computernerdzach/Reinar/wiki/Canyon-Crest-Nursery)
 ### [Highflats](https://github.com/computernerdzach/Reinar/wiki/Highflats)
-## Reinar Center (not yet named)
+## <u>Reinar Center (not yet named)</u>
 ### [Kanga City (not yet named)](https://github.com/computernerdzach/Reinar/wiki/kanga_city)
 ### [Murica](https://github.com/computernerdzach/Reinar/wiki/Murica)
-## The Southern Peninsula
-## Western Islands (not yet named)
+## <u>The Southern Peninsula</u>
+## <u>Western Islands (not yet named)</u>
 ### [Derag](https://github.com/computernerdzach/Reinar/wiki/Derag)
 * [Nōgyō](https://github.com/computernerdzach/Reinar/wiki/Nōgyō)
 * [Seizō](https://github.com/computernerdzach/Reinar/wiki/Seizō)
