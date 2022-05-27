@@ -1,4 +1,4 @@
-![City of Neldurol, nestled against Mount Ain.](https://user-images.githubusercontent.com/45415247/168628300-335b84c4-598b-422d-99df-7ad2f9e65abb.jpeg)
+![City of Neldurol, nestled against Mount Ain.](https://github.com/computernerdzach/Reinar/blob/main/hot%20nights%20hotter%20days.jpg)
 Neldurol is a dwarven mining city at the base of Mount Ain. They produce gems and ore which are traded in a major shipping yard near the city. 
 ![Neldurol Shipping Yard](https://user-images.githubusercontent.com/45415247/168628295-c0e9f213-9afb-485f-a8b8-3928603656df.jpeg)
 Typically dwarves are the predominant race, though Humans and Highlings aren’t completely unheard of, and occasionally Dragonborn show up in their airships. Most other races are rarely, if ever, seen around Neldurol.
