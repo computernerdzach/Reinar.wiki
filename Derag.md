@@ -1,3 +1,5 @@
+![Cliff Buildings](https://github.com/computernerdzach/Reinar/blob/main/cliff%20buildings.jpg)
+
 A magenta paradise with an ancient yet burgeoning metropolis nestled among sheer cliffs and waterfalls. Much of the land and plants are varying shades of pink and magenta, contrasted by beautiful blue and white skies full of floating sub-district islands. 
 
 ![Derag waterfalls](https://github.com/computernerdzach/Reinar/blob/main/derag%20waterfall.jpg) 
