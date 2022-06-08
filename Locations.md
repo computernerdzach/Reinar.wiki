@@ -19,4 +19,7 @@
 
 ---
 
-![Zones of Reinar](https://github.com/computernerdzach/Reinar/blob/main/more_zones_ab735a5e7fb.jpg)
+![Zones of Reinar](https://github.com/computernerdzach/Reinar/blob/main/zones%20and%20roads.jpg)
+RED: Informal Borders
+BLUE: Region Names
+ORANGE: Roads or Well-Traveled Paths
