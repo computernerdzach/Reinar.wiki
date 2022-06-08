@@ -20,6 +20,6 @@
 ---
 
 ![Zones of Reinar](https://github.com/computernerdzach/Reinar/blob/main/zones%20and%20roads.jpg)
-RED: Informal Borders
+RED: Informal Borders\n
 BLUE: Region Names
 ORANGE: Roads or Well-Traveled Paths
