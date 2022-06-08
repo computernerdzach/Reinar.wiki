@@ -2,4 +2,6 @@
 
 An ominously large cavern seemingly hidden by a massive dune. The open side showcases a darkened, cool tunnel lined with stalactites, resembling sharp bestial teeth.
 
+![Rocky Dunes](https://github.com/computernerdzach/Reinar/blob/main/rocky%20dunes.jpg)
+
 ![Cave mouth](https://github.com/computernerdzach/Reinar/blob/main/cave_mouth.jpg)
