@@ -1,7 +1,7 @@
 # Regions, Cities, and Districts / Wards
 ## <u>The Eastern Wastes</u>
 ### [The Crushed Crystal Desert](https://github.com/computernerdzach/Reinar/wiki/Crushed-Crystal-Desert)
-- [Lion's Mouth Cavern](https://github.com/computernerdzach/Reinar/wiki/Lion's-Mouth-Cavern)
+- [Lion's Maw Cavern](https://github.com/computernerdzach/Reinar/wiki/Lion's-Mouth-Cavern)
 ### [Neldurol](https://github.com/computernerdzach/Reinar/wiki/Neldurol)
 ## <u>The Frozen North (not yet named)</u>
 ## <u>The Frozen South (not yet named)</u>
