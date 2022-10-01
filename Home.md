@@ -4,7 +4,7 @@ Learn about all of the [races](https://github.com/computernerdzach/Reinar/wiki/T
 
 Review the historical [timeline](https://github.com/computernerdzach/Reinar/wiki/Timeline).
 
-See a map of Reinar to explore the different [locations](https://github.com/computernerdzach/Reinar/wiki/Locations).
+See a map of Reinar to explore the different [locations](https://github.com/computernerdzach/Reinar/wiki/Locations-and-Routes).
 
 Get to know the different [organizations and factions](https://github.com/computernerdzach/Reinar/wiki/Organizations-and-Factions) of Reinar.
 
